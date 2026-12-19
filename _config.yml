@@ -1,0 +1,22 @@
+title: Kaan Murat Gül
+description: Medical student at Istanbul University Faculty of Medicine. Research on myelin repair in multiple sclerosis.
+author: Kaan Murat Gül
+url: "https://kaanmuratgull.github.io"
+baseurl: ""
+lang: en
+
+# Turn the Blog on when the first real posts are ready:
+# set show_blog to true and remove "published: false" from blog/index.html.
+show_blog: false
+
+# Path of the CV file. Leave empty until the PDF (without the phone number) is added.
+# Example: cv_pdf: /assets/cv/Kaan_Murat_Gul_CV.pdf
+cv_pdf:
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+permalink: /blog/:year/:month/:title/
+exclude:
+  - README.md

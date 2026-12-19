@@ -1,0 +1,9 @@
+<div class="navrow" style="position: relative; max-width: 1120px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="{{ "/" | relative_url }}" class="nav brand" style="font-family: Fraunces, Georgia, serif; font-size: 27px; font-weight: 600; letter-spacing: -0.01em">Kaan Murat Gül</a>
+<nav aria-label="Main" class="mainnav" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px; font-weight: 500">
+<a href="{{ "/about/" | relative_url }}" class="nav{% if page.nav == 'about' %} on{% endif %}"{% if page.nav == 'about' %} aria-current="page"{% endif %}>About Me</a>
+<a href="{{ "/research/" | relative_url }}" class="nav{% if page.nav == 'research' %} on{% endif %}"{% if page.nav == 'research' %} aria-current="page"{% endif %}>Research</a>
+{% if site.show_blog %}<a href="{{ "/blog/" | relative_url }}" class="nav{% if page.nav == 'blog' %} on{% endif %}"{% if page.nav == 'blog' %} aria-current="page"{% endif %}>Blog</a>
+{% endif %}<a href="{{ "/cv/" | relative_url }}" class="nav{% if page.nav == 'cv' %} on{% endif %}"{% if page.nav == 'cv' %} aria-current="page"{% endif %}>CV</a>
+</nav>
+</div>
