@@ -699,9 +699,10 @@ permalink: /
 <div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 20px">
 <p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #2F5D46">News</p>
 <div class="news" role="region" aria-label="News" tabindex="0" style="display: flex; flex-direction: column; border-top: 1px solid #E2D9C6">
-{% assign news_items = site.news | sort: "date" | reverse %}{% for n in news_items %}
+{% assign news_items = site.news | sort: "date" | reverse %}{% for n in news_items limit: 3 %}
 <a class="news-item" href="{{ n.url | relative_url }}" style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #E2D9C6; color: inherit; text-decoration: none"><p style="margin: 0; flex: 0 0 120px; font-size: 16px; font-weight: 600; color: #3E5C4A">{{ n.label }}</p><p style="margin: 0; flex: 1 1 400px; font-size: 18px; line-height: 1.55; color: #1A1A1A">{{ n.summary }} <span class="news-more" aria-hidden="true">→</span></p></a>{% endfor %}
 </div>
 <div class="news-dots" aria-hidden="true"></div>
+<a href="{{ "/news/" | relative_url }}" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; color: #2F5D46">All news →</a>
 </div>
 </main>

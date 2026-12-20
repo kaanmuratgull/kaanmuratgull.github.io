@@ -35,3 +35,4 @@ defaults:
       type: news
     values:
       layout: news
+      nav: news

@@ -1,0 +1,29 @@
+---
+layout: default
+title: "News"
+description: "News and updates from Kaan Murat Gül."
+nav: news
+permalink: /news/
+---
+<div style="background: #1F3D2B; color: #F4EFE4">
+{% include nav.html %}
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px 32px 40px">
+<h1 class="page-title" style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; color: #F4EFE4">News</h1>
+</div>
+</div>
+<main style="flex: 1 0 auto; width: 100%">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 48px">
+{% assign news_items = site.news | sort: "date" | reverse %}
+{% assign by_year = news_items | group_by_exp: "n", "n.date | date: '%Y'" %}
+{% for y in by_year %}
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #2F5D46">{{ y.name }}</p>
+<div class="news-all" style="display: flex; flex-direction: column; border-top: 1px solid #E2D9C6">
+{% for n in y.items %}
+<a class="news-item" href="{{ n.url | relative_url }}" style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #E2D9C6; color: inherit; text-decoration: none"><p style="margin: 0; flex: 0 0 120px; font-size: 16px; font-weight: 600; color: #3E5C4A">{{ n.label }}</p><p style="margin: 0; flex: 1 1 400px; font-size: 18px; line-height: 1.55; color: #1A1A1A">{{ n.summary }} <span class="news-more" aria-hidden="true">→</span></p></a>
+{% endfor %}
+</div>
+</div>
+{% endfor %}
+</div>
+</main>
