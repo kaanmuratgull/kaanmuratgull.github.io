@@ -20,3 +20,18 @@ plugins:
 permalink: /blog/:year/:month/:title/
 exclude:
   - README.md
+
+# News items. Each file in _news/ is one news item and gets its own page.
+# Front matter: title, date, label (shown date), summary (one line on the home page),
+# images (list of {src, caption}), documents (list of {file, name}).
+collections:
+  news:
+    output: true
+    permalink: /news/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: news
+    values:
+      layout: news

@@ -46,3 +46,8 @@ img { max-width: 100%; }
 @media (max-width: 700px) and (prefers-reduced-motion: reduce) {
   .news { scroll-behavior: auto; }
 }
+a.news-item .news-more { color: #2F5D46; font-weight: 600; transition: transform .15s; display: inline-block; }
+a.news-item:hover p:last-child, a.news-item:focus-visible p:last-child { text-decoration: underline; text-underline-offset: 3px; }
+a.news-item:hover .news-more { transform: translateX(4px); }
+.news-body p { margin: 0 0 1em; }
+@media (prefers-reduced-motion: reduce) { a.news-item .news-more { transition: none; } }
