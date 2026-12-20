@@ -11,7 +11,7 @@ show_blog: false
 
 # Path of the CV file. Leave empty until the PDF (without the phone number) is added.
 # Example: cv_pdf: /assets/cv/Kaan_Murat_Gul_CV.pdf
-cv_pdf:
+cv_pdf: /assets/cv/Kaan_Murat_Gul_CV.pdf
 
 plugins:
   - jekyll-sitemap
