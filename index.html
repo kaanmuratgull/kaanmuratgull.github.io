@@ -682,7 +682,7 @@ permalink: /
 <div style="position: relative; max-width: 1120px; margin: 0 auto; padding: 56px 32px 96px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #CFE0D2">Medical student</p>
-<h1 class="hero-title" style="margin: 0; font-size: 52px; line-height: 1.1; font-weight: 600; letter-spacing: -0.025em; color: #F4EFE4; max-width: 560px">Neuroimmunology and structural bioinformatics</h1>
+<img class="hero-photo-mobile" loading="lazy" src="{{ "/assets/img/kaan-murat-gul.jpg" | relative_url }}" alt="" width="400" height="500" style="width: 100%; max-width: 400px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 24px; display: block"><h1 class="hero-title" style="margin: 0; font-size: 52px; line-height: 1.1; font-weight: 600; letter-spacing: -0.025em; color: #F4EFE4; max-width: 560px">Neuroimmunology and structural bioinformatics</h1>
 <p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 22px; line-height: 1.6; color: #E4EDE5; max-width: 520px">I am a fourth-year medical student at Istanbul University. I am interested in neuroscience, neuroimmunology and structural bioinformatics. I use in silico methods and 3D models to study the molecular mechanisms behind neuroimmunological disorders.</p>
 <p style="margin: 0; font-size: 16px; color: #CFE0D2">Istanbul University Faculty of Medicine · Istanbul</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
@@ -690,7 +690,7 @@ permalink: /
 {% endif %}<a href="{{ "/research/" | relative_url }}" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1px solid rgba(244,239,228,0.5); color: #F4EFE4; font-size: 16px; font-weight: 600">Research</a>
 </div>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center">
+<div class="hero-photo" style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center">
 <img src="{{ "/assets/img/kaan-murat-gul.jpg" | relative_url }}" alt="Portrait of Kaan Murat Gül" width="400" height="500" style="width: 100%; max-width: 400px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 24px; display: block">
 </div>
 </div>
@@ -698,10 +698,11 @@ permalink: /
 <main style="flex: 1 0 auto; width: 100%">
 <div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 20px">
 <p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #2F5D46">News</p>
-<div style="display: flex; flex-direction: column; border-top: 1px solid #E2D9C6">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #E2D9C6"><p style="margin: 0; flex: 0 0 120px; font-size: 16px; font-weight: 600; color: #3E5C4A">Dec 2026</p><p style="margin: 0; flex: 1 1 400px; font-size: 18px; line-height: 1.55; color: #1A1A1A">I became a student member of the European Academy of Neurology (EAN).</p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #E2D9C6"><p style="margin: 0; flex: 0 0 120px; font-size: 16px; font-weight: 600; color: #3E5C4A">Nov 2026</p><p style="margin: 0; flex: 1 1 400px; font-size: 18px; line-height: 1.55; color: #1A1A1A">I completed a one-week clinical observership in the Department of Neurology.</p></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #E2D9C6"><p style="margin: 0; flex: 0 0 120px; font-size: 16px; font-weight: 600; color: #3E5C4A">Sep 2026</p><p style="margin: 0; flex: 1 1 400px; font-size: 18px; line-height: 1.55; color: #1A1A1A">I attended the EAN Regional Teaching Course in Istanbul.</p></div>
+<div class="news" role="region" aria-label="News" tabindex="0" style="display: flex; flex-direction: column; border-top: 1px solid #E2D9C6">
+<div class="news-item" style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #E2D9C6"><p style="margin: 0; flex: 0 0 120px; font-size: 16px; font-weight: 600; color: #3E5C4A">Dec 2026</p><p style="margin: 0; flex: 1 1 400px; font-size: 18px; line-height: 1.55; color: #1A1A1A">I became a student member of the European Academy of Neurology (EAN).</p></div>
+<div class="news-item" style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #E2D9C6"><p style="margin: 0; flex: 0 0 120px; font-size: 16px; font-weight: 600; color: #3E5C4A">Nov 2026</p><p style="margin: 0; flex: 1 1 400px; font-size: 18px; line-height: 1.55; color: #1A1A1A">I completed a one-week clinical observership in the Department of Neurology.</p></div>
+<div class="news-item" style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #E2D9C6"><p style="margin: 0; flex: 0 0 120px; font-size: 16px; font-weight: 600; color: #3E5C4A">Sep 2026</p><p style="margin: 0; flex: 1 1 400px; font-size: 18px; line-height: 1.55; color: #1A1A1A">I attended the EAN Regional Teaching Course in Istanbul.</p></div>
 </div>
+<div class="news-dots" aria-hidden="true"></div>
 </div>
 </main>
