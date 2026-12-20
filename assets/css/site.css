@@ -51,3 +51,7 @@ a.news-item:hover p:last-child, a.news-item:focus-visible p:last-child { text-de
 a.news-item:hover .news-more { transform: translateX(4px); }
 .news-body p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) { a.news-item .news-more { transition: none; } }
+.mol-ctrl button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid #D9CFBA; background: #F4EFE4; color: #1F3D2B; font-size: 18px; font-weight: 600; line-height: 1; cursor: pointer; }
+.mol-ctrl button:hover, .mol-ctrl button:focus-visible { background: #1F3D2B; color: #F4EFE4; }
+.mol-key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+#mol-viewer canvas { touch-action: none; }

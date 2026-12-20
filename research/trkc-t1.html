@@ -28,8 +28,19 @@ permalink: /research/trkc-t1/
 <div style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 15px; font-weight: 700; color: #3E5C4A">Status</p><p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.6">Ongoing. Manuscript in preparation.</p></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 15px; font-weight: 700; color: #3E5C4A">Outputs</p><p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.6">Poster presentation at the 29th International Medical Sciences Student Congress (IMSSC), April 2026.</p></div>
 </div>
-<div style="flex: 1 1 280px; min-width: 0">
-<img src="{{ "/assets/img/trkc-t1.webp" | relative_url }}" alt="AlphaFold model of the TrkC receptor pair" style="width: 100%; height: auto; display: block; background: #FFFFFF; border: 1px solid #D9CFBA; border-radius: 16px; padding: 16px; box-sizing: border-box">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div class="mol-box" style="position: relative; width: 100%; aspect-ratio: 4 / 5; background: #FFFFFF; border: 1px solid #D9CFBA; border-radius: 16px; overflow: hidden">
+<div id="mol-viewer" data-model="{{ "/assets/models/trkc-nt3-complex.pdb" | relative_url }}" role="img" aria-label="Interactive 3D model of two TrkC receptors bound to two NT-3 molecules. Drag to rotate." style="position: absolute; inset: 0"></div>
+<div class="mol-ctrl" style="position: absolute; right: 10px; bottom: 10px; display: flex; gap: 6px">
+<button type="button" data-mol="in" aria-label="Zoom in">+</button><button type="button" data-mol="out" aria-label="Zoom out">−</button><button type="button" data-mol="reset" aria-label="Reset view">↺</button>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: #3A3A3A">
+<span><span class="mol-key" style="background: #2F5D46"></span>TrkC receptor (chain A)</span>
+<span><span class="mol-key" style="background: #8DB89A"></span>TrkC receptor (chain B)</span>
+<span><span class="mol-key" style="background: #B5553C"></span>NT-3</span>
+</div>
+<p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 16px; line-height: 1.5; color: #3A3A3A">AlphaFold3 model of the canonical TrkC–NT-3 complex. Drag to rotate. Use the buttons, or Ctrl/⌘ + scroll, to zoom.</p>
 </div>
 </div>
 </div>
@@ -78,3 +89,6 @@ permalink: /research/trkc-t1/
 </div>
 </div>
 </main>
+
+<script src="{{ "/assets/js/3Dmol-min.js" | relative_url }}" defer></script>
+<script src="{{ "/assets/js/mol.js" | relative_url }}" defer></script>
