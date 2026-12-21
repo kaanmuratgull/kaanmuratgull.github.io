@@ -135,5 +135,5 @@ a.post-item:hover .news-more { transform: translateX(4px); }
 .about-text p.beside { overflow: hidden; }
 @media (max-width: 700px) { .about-text p { text-align: left; } }
 /* Portrait documents (certificates): same box width family, taller, full page visible. */
-.ph.main.tall { width: 340px; height: auto; aspect-ratio: auto; object-fit: initial; border-radius: 6px; box-shadow: 0 6px 22px rgba(31,61,43,0.18); }
-@media (max-width: 900px) { .ph.main.tall { width: 100%; max-width: 340px; height: auto; aspect-ratio: auto; } }
+.ph.main.tall { width: 420px; height: auto; aspect-ratio: auto; object-fit: initial; border-radius: 6px; box-shadow: 0 6px 22px rgba(31,61,43,0.18); }
+@media (max-width: 900px) { .ph.main.tall { width: 100%; max-width: 420px; height: auto; aspect-ratio: auto; } }
