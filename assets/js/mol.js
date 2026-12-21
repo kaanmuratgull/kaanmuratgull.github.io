@@ -43,6 +43,13 @@
   var hoverMuted = false; // after a click, hide the chain label until the mouse moves away from the click point
   var clickX = 0, clickY = 0;
   el.addEventListener('pointerdown', function (e) { clickX = e.clientX; clickY = e.clientY; });
+  // A click on empty white space (no amino acid under it) removes all residue labels.
+  var atomClicked = false;
+  el.addEventListener('pointerup', function (e) {
+    if (Math.abs(e.clientX - clickX) + Math.abs(e.clientY - clickY) > 5) return;
+    atomClicked = false;
+    setTimeout(function () { if (!atomClicked && order.length) clearPicked(); }, 60);
+  });
   el.addEventListener('pointermove', function (e) {
     if (hoverMuted && Math.abs(e.clientX - clickX) + Math.abs(e.clientY - clickY) > 12) hoverMuted = false;
   });
@@ -55,6 +62,14 @@
       var p = k.split(':');
       viewer.addStyle({ chain: p[0], resi: +p[1] }, { stick: { colorscheme: 'Jmol', radius: 0.22 } });
     });
+  }
+
+  function clearPicked() {
+    Object.keys(picked).forEach(function (k) { viewer.removeLabel(picked[k].label); });
+    picked = {};
+    order = [];
+    baseStyle();
+    viewer.render();
   }
 
   function residueText(atom) {
@@ -84,6 +99,7 @@
     // Click: show the side chain of that residue and name it. Click again to hide.
     viewer.setClickable({}, true, function (atom) {
       if (!atom || !chains[atom.chain]) return;
+      atomClicked = true;
       if (hoverLabel) { viewer.removeLabel(hoverLabel); hoverLabel = null; }
       hoverMuted = true;
       var key = atom.chain + ':' + atom.resi;
@@ -127,14 +143,7 @@
       if (a === 'play') { setSpin(!spinning); return; }
       if (a === 'in') viewer.zoom(1.25, 250);
       else if (a === 'out') viewer.zoom(0.8, 250);
-      else {
-        Object.keys(picked).forEach(function (k) { viewer.removeLabel(picked[k].label); });
-        picked = {};
-        order = [];
-        baseStyle();
-        viewer.zoomTo();
-        viewer.render();
-      }
+      else { clearPicked(); viewer.zoomTo(); viewer.render(); }
     });
   });
   window.addEventListener('resize', function () { viewer.resize(); });
