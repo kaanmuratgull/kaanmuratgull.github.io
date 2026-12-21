@@ -118,16 +118,16 @@ a.post-item:hover .news-more { transform: translateX(4px); }
   .news-row { gap: 16px; }
 }
 
-/* About Me: text flows around two photos of the same size (360 x 270), right then left. */
+/* About Me: text flows around two uncropped photos of the same width (360 px), right then left. */
 .about-wrap { max-width: 1056px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 40px; }
 .about-text { font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.7; color: #1A1A1A; }
 .about-text p { margin: 0 0 1em; }
 .about-text::after { content: ""; display: block; clear: both; }
-.about-ph { width: 360px; height: 270px; object-fit: cover; border-radius: 24px; display: block; }
+.about-ph { width: 360px; height: auto; border-radius: 24px; display: block; }
 .about-ph.right { float: right; margin: 6px 0 20px 40px; }
 .about-ph.left { float: left; margin: 6px 40px 20px 0; }
 @media (max-width: 700px) {
   .about-wrap { padding: 48px 20px; }
   .about-text { font-size: 19px; }
-  .about-ph.right, .about-ph.left { float: none; width: 100%; height: auto; aspect-ratio: 4 / 3; margin: 0 0 20px; }
+  .about-ph.right, .about-ph.left { float: none; width: 100%; height: auto; margin: 0 0 20px; }
 }
