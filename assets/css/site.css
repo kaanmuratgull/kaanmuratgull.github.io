@@ -131,3 +131,6 @@ a.post-item:hover .news-more { transform: translateX(4px); }
   .about-text { font-size: 19px; }
   .about-ph.right, .about-ph.left { float: none; width: 100%; height: auto; margin: 0 0 20px; }
 }
+.about-text p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.about-text p.beside { overflow: hidden; }
+@media (max-width: 700px) { .about-text p { text-align: left; } }
