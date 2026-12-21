@@ -6,8 +6,8 @@ label: May 2026
 summary: "I wrote about why people hear music differently, and about amusia, in the second issue of Putamen."
 images:
   - src: /assets/news/putamen-issue-2-cover.jpg
-    caption: "Cover of Putamen, Issue 2."
-    max: 320px
+    alt: "Cover of Putamen, Issue 2"
+    fit: contain
 documents:
   - file: /assets/docs/putamen-issue-2.pdf
     name: "Putamen, Issue 2 (in Turkish)"

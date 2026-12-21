@@ -6,8 +6,8 @@ label: May 2025
 summary: "I wrote about the history and future of neuroaesthetics in the first issue of Putamen Science Magazine."
 images:
   - src: /assets/news/putamen-issue-1-cover.jpg
-    caption: "Cover of Putamen, Issue 1."
-    max: 320px
+    alt: "Cover of Putamen, Issue 1"
+    fit: contain
 documents:
   - file: /assets/docs/putamen-issue-1.pdf
     name: "Putamen, Issue 1 (in Turkish)"

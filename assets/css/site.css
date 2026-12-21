@@ -92,3 +92,42 @@ a.post-item:hover .news-more { transform: translateX(4px); }
 .news-body h2 { font-size: 24px; line-height: 1.3; font-weight: 600; color: #1F3D2B; margin: 1.4em 0 0.4em; }
 @media (max-width: 700px) { .news-more-photos { grid-template-columns: 1fr !important; } .news-body { font-size: 19px !important; } }
 @media (max-width: 700px) { .about-photos { flex-basis: 100% !important; } }
+
+/* Activity pages: one photo size for every page.
+   Big photo: 480 x 320 (3:2). Small photos in the row below: 300 x 200 (3:2). */
+.news-wrap { max-width: 1056px; margin: 0 auto; padding: 56px 32px 72px; display: flex; flex-direction: column; align-items: center; gap: 40px; }
+.news-wrap .news-body { font-family: Newsreader, Georgia, serif; font-size: 20px; line-height: 1.7; color: #111111; }
+.news-main { display: flex; align-items: center; justify-content: center; gap: 48px; width: 100%; }
+.news-main .news-body { flex: 1 1 0; min-width: 0; max-width: 520px; }
+.news-text-top { max-width: 760px; text-align: left; }
+.ph { display: block; object-fit: cover; border-radius: 24px; background: #FFFFFF; }
+.ph.contain { object-fit: contain; background: transparent; }
+.ph.main, .news-row.big .ph { width: 480px; height: 320px; flex: 0 0 auto; }
+.news-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; width: 100%; }
+.news-row.small .ph { width: 300px; height: 200px; border-radius: 18px; }
+.news-docs { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+@media (max-width: 900px) {
+  .news-main { flex-direction: column; }
+  .news-main .news-body { max-width: 100%; }
+  .ph.main, .news-row.big .ph { width: 100%; max-width: 480px; height: auto; aspect-ratio: 3 / 2; }
+}
+@media (max-width: 700px) {
+  .news-wrap { padding: 40px 20px 56px; }
+  .news-wrap .news-body { font-size: 19px; }
+  .news-row.small .ph { width: calc(50% - 8px); height: auto; aspect-ratio: 3 / 2; }
+  .news-row { gap: 16px; }
+}
+
+/* About Me: text flows around two photos of the same size (360 x 240), right then left. */
+.about-wrap { max-width: 1056px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 40px; }
+.about-text { font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.7; color: #1A1A1A; }
+.about-text p { margin: 0 0 1em; }
+.about-text::after { content: ""; display: block; clear: both; }
+.about-ph { width: 360px; height: 240px; object-fit: cover; border-radius: 24px; display: block; }
+.about-ph.right { float: right; margin: 6px 0 20px 40px; }
+.about-ph.left { float: left; margin: 6px 40px 20px 0; }
+@media (max-width: 700px) {
+  .about-wrap { padding: 48px 20px; }
+  .about-text { font-size: 19px; }
+  .about-ph.right, .about-ph.left { float: none; width: 100%; height: auto; aspect-ratio: 3 / 2; margin: 0 0 20px; }
+}
