@@ -38,7 +38,14 @@
   }
 
   var picked = {}; // key -> { label }
+  var order = []; // keys in click order; at most 2 residues are labelled
   var hoverLabel = null;
+  var hoverMuted = false; // after a click, hide the chain label until the mouse moves away from the click point
+  var clickX = 0, clickY = 0;
+  el.addEventListener('pointerdown', function (e) { clickX = e.clientX; clickY = e.clientY; });
+  el.addEventListener('pointermove', function (e) {
+    if (hoverMuted && Math.abs(e.clientX - clickX) + Math.abs(e.clientY - clickY) > 12) hoverMuted = false;
+  });
 
   function baseStyle() {
     Object.keys(chains).forEach(function (c) {
@@ -64,7 +71,7 @@
 
     // Hover: show which chain is under the mouse.
     viewer.setHoverable({}, true, function (atom) {
-      if (!atom || !chains[atom.chain]) return;
+      if (!atom || !chains[atom.chain] || hoverMuted) return;
       if (hoverLabel) viewer.removeLabel(hoverLabel);
       hoverLabel = viewer.addLabel(chains[atom.chain].name + ' · chain ' + atom.chain,
         Object.assign({ position: { x: atom.x, y: atom.y, z: atom.z } }, labelStyle));
@@ -77,11 +84,20 @@
     // Click: show the side chain of that residue and name it. Click again to hide.
     viewer.setClickable({}, true, function (atom) {
       if (!atom || !chains[atom.chain]) return;
+      if (hoverLabel) { viewer.removeLabel(hoverLabel); hoverLabel = null; }
+      hoverMuted = true;
       var key = atom.chain + ':' + atom.resi;
       if (picked[key]) {
         viewer.removeLabel(picked[key].label);
         delete picked[key];
+        order = order.filter(function (k) { return k !== key; });
       } else {
+        if (order.length >= 2) {
+          var old = order.shift();
+          viewer.removeLabel(picked[old].label);
+          delete picked[old];
+        }
+        order.push(key);
         var ca = viewer.selectedAtoms({ chain: atom.chain, resi: atom.resi, atom: 'CA' })[0] || atom;
         picked[key] = {
           label: viewer.addLabel(residueText(atom), Object.assign({
@@ -114,6 +130,7 @@
       else {
         Object.keys(picked).forEach(function (k) { viewer.removeLabel(picked[k].label); });
         picked = {};
+        order = [];
         baseStyle();
         viewer.zoomTo();
         viewer.render();
