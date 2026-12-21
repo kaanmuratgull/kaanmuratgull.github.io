@@ -1,4 +1,5 @@
 ---
+sitemap: false
 title: "Start of the TrkC research project"
 date: 2026-01-01
 label: Jan 2026

@@ -1,4 +1,5 @@
 ---
+sitemap: false
 title: "Clinical observership in neurology"
 date: 2025-11-01
 label: Nov 2025

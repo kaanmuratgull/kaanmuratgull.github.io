@@ -24,7 +24,7 @@
   items.forEach(function (_, i) {
     var d = document.createElement('button');
     d.type = 'button';
-    d.setAttribute('aria-label', 'Show news ' + (i + 1));
+    d.setAttribute('aria-label', 'Show item ' + (i + 1));
     d.addEventListener('click', function () { pause(); go(i); });
     dotsBox.appendChild(d);
     dots.push(d);

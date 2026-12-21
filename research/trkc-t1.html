@@ -31,6 +31,9 @@ permalink: /research/trkc-t1/
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
 <div class="mol-box" style="position: relative; width: 100%; aspect-ratio: 4 / 5; background: #FFFFFF; border: 1px solid #D9CFBA; border-radius: 16px; overflow: hidden">
 <div id="mol-viewer" data-model="{{ "/assets/models/trkc-nt3-complex.pdb" | relative_url }}" role="img" aria-label="Interactive 3D model of two TrkC receptors bound to two NT-3 molecules. Drag to rotate." style="position: absolute; inset: 0"></div>
+<div class="mol-ctrl" style="position: absolute; left: 10px; bottom: 10px; display: flex; gap: 6px">
+<button type="button" data-mol="play" aria-label="Pause rotation" aria-pressed="true">▶</button>
+</div>
 <div class="mol-ctrl" style="position: absolute; right: 10px; bottom: 10px; display: flex; gap: 6px">
 <button type="button" data-mol="in" aria-label="Zoom in">+</button><button type="button" data-mol="out" aria-label="Zoom out">−</button><button type="button" data-mol="reset" aria-label="Reset view">↺</button>
 </div>
@@ -38,9 +41,10 @@ permalink: /research/trkc-t1/
 <div style="display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: #3A3A3A">
 <span><span class="mol-key" style="background: #2F5D46"></span>TrkC receptor (chain A)</span>
 <span><span class="mol-key" style="background: #8DB89A"></span>TrkC receptor (chain B)</span>
-<span><span class="mol-key" style="background: #B5553C"></span>NT-3</span>
+<span><span class="mol-key" style="background: #B5553C"></span>NT-3 (chain C)</span>
+<span><span class="mol-key" style="background: #D98A6C"></span>NT-3 (chain D)</span>
 </div>
-<p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 16px; line-height: 1.5; color: #3A3A3A">AlphaFold3 model of the canonical TrkC–NT-3 complex. Drag to rotate. Use the buttons, or Ctrl/⌘ + scroll, to zoom.</p>
+<p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 16px; line-height: 1.5; color: #3A3A3A">AlphaFold3 model of the canonical TrkC–NT-3 complex. Drag to rotate, and use the button at the bottom left to play or pause the rotation. Use the buttons, or Ctrl/⌘ + scroll, to zoom. Point at a chain to see its name. Click an amino acid to show its side chain and its name, and click it again to hide it. Residue numbers follow UniProt (TrkC: Q16288, NT-3: P20783).</p>
 </div>
 </div>
 </div>

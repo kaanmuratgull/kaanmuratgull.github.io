@@ -5,9 +5,8 @@ url: "https://kaanmuratgul.com"
 baseurl: ""
 lang: en
 
-# Turn the Blog on when the first real posts are ready:
-# set show_blog to true and remove "published: false" from blog/index.html.
-show_blog: false
+# Blog is on. Posts live in _posts/ and use _layouts/post.html.
+show_blog: true
 
 # Path of the CV file. Leave empty until the PDF (without the phone number) is added.
 # Example: cv_pdf: /assets/cv/Kaan_Murat_Gul_CV.pdf

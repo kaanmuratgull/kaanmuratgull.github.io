@@ -1,4 +1,5 @@
 ---
+sitemap: false
 title: "Student member of the European Academy of Neurology"
 date: 2026-12-01
 label: Dec 2026

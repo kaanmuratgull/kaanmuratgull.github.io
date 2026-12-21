@@ -1,0 +1,29 @@
+---
+layout: default
+nav: blog
+---
+<div style="background: #1F3D2B; color: #F4EFE4">
+{% include nav.html %}
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px 32px 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 820px">
+<a href="{{ "/blog/" | relative_url }}" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; color: #F4EFE4">← Blog</a>
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C9D8C5">{{ page.magazine }} · {{ page.issue }}</p>
+<h1 class="page-title" style="margin: 0; font-size: 40px; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: #F4EFE4">{{ page.title }}</h1>
+<p style="margin: 0; font-size: 16px; color: #C9D8C5">Kaan Murat Gül · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+</div>
+</div>
+</div>
+<main style="flex: 1 0 auto; width: 100%">
+<article class="article" style="max-width: 760px; margin: 0 auto; padding: 56px 32px 72px">
+{% if page.note %}<p class="article-note">{{ page.note }}</p>{% endif %}
+<div class="article-body">
+{{ content }}
+</div>
+{% if page.pdf %}
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px">
+<a href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #1F3D2B; color: #F4EFE4; font-size: 16px; font-weight: 600">Read the full issue in Turkish (PDF)</a>
+</div>
+{% endif %}
+<p style="margin: 40px 0 0; padding-top: 16px; border-top: 1px solid #E2D9C6; font-size: 15px; color: #3A3A3A">This post is for education only. It is not medical advice.</p>
+</article>
+</main>
