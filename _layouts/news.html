@@ -22,7 +22,7 @@ layout: default
 {% else %}
 <div class="news-main">
 <div class="news-body">{{ content }}</div>
-{% if n > 0 %}{% assign im = imgs[0] %}<img class="ph main{% if im.fit == 'contain' %} contain{% endif %}" src="{{ im.src | relative_url }}" alt="{{ im.alt | default: page.title | escape }}" style="object-position: {{ im.pos | default: '50% 50%' }}">{% endif %}
+{% if n > 0 %}{% assign im = imgs[0] %}<img class="ph main{% if im.fit == 'contain' %} contain{% endif %}{% if im.tall %} tall{% endif %}" src="{{ im.src | relative_url }}" alt="{{ im.alt | default: page.title | escape }}" style="object-position: {{ im.pos | default: '50% 50%' }}">{% endif %}
 </div>
 {% if n > 2 %}
 <div class="news-row small">
