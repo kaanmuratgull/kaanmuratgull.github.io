@@ -7,10 +7,9 @@ summary: "I presented a poster at the 29th International Medical Sciences Studen
 images:
   - src: /assets/news/imssc-poster.jpg
     caption: "Next to my poster at the congress."
+    max: 400px
   - src: /assets/news/imssc-team.jpg
     caption: "With the project team in front of the poster."
 documents: []
 ---
-In April 2026, I presented a poster at the 29th International Medical Sciences Student Congress (IMSSC). The poster was titled "Defining the Dominant-Negative Effects of TrkC Receptor Variants Using Structural Bioinformatics and Thermodynamic Methods".
-
-The poster came from my in silico research project on multiple sclerosis (MS). In this project, we study short forms of the TrkC receptor. We use computer models to test whether these short forms can block the repair signals that myelin-making cells need. You can read more about the project on the [research page](/research/trkc-t1/).
+In April 2026, I presented a poster at the 29th International Medical Sciences Student Congress (IMSSC). The poster was titled "Defining the Dominant-Negative Effects of TrkC Receptor Variants Using Structural Bioinformatics and Thermodynamic Methods" and came from my in silico research project on multiple sclerosis (MS). In this project, we study short forms of the TrkC receptor and use computer models to test whether they can block the repair signals that myelin-making cells need. Presenting this work at an international student congress helped me practise explaining my own research clearly and discussing it with other students and researchers.
